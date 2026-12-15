@@ -104,8 +104,9 @@
   \   dup dup * *
   \ or  dup dup * swap *   (there are multiple ways)
   \ Replace what's below with actual code:
-." no solution "
-  cr
+
+	dup dup * *
+
 ;
 
 \ Task 1: Define a word is-less? ( n1 n2 -- )
@@ -115,8 +116,8 @@
 \   1 2 is-less?   -> prints YES
 \   2 1 is-less?   -> prints NO
 : is-less? ( n1 n2 -- )
-." no solution "
-  cr
+	 < if ." YES" else ." NO" then cr
+ 	
 ;
 
 \ Task 2: Define a word my-negate ( n -- -n )
@@ -125,8 +126,8 @@
 \   5 my-negate .  -> prints -5
 \   -3 my-negate . -> prints 3
 : my-negate ( n -- -n )
-." no solution "
-  cr
+	-1 * 
+	
 ;
 
 \ ----------------------------------------------------------
@@ -150,7 +151,7 @@
   \ HINT:
   \   You can rearrange the stack and call 'squared' twice,
   \   then add the results.
-." no solution "
+
 ;
 
 \ ----------------------------------------------------------
@@ -166,10 +167,8 @@
 \       Takes two numbers a and b from the stack,
 \       sums them, and squares the result, leaving (a+b)^2 on the stack.
 
-: square-of-sum
-\ ( a b -- (a+b)^2 )
-." no solution "
-  cr
+: square-of-sum ( a b -- [a+b]^2 )
+    + squared
 ;
 
 \ ----------------------------------------------------------
@@ -183,9 +182,9 @@
 cr
 ." -- Running Tests --" cr
 
-\ Hello world test
-." 1) hello ->" cr
-hello
+ \ Hello world test
+ ." 1) hello ->" cr
+ hello
 
 \ Double test
 ." 2) double 5 ->" cr
