@@ -152,6 +152,7 @@
   \   You can rearrange the stack and call 'squared' twice,
   \   then add the results.
 
+	squared swap squared +
 ;
 
 \ ----------------------------------------------------------

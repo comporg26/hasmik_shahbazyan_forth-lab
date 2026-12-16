@@ -19,10 +19,10 @@ NO
 3 
 
 squaresum tests:
-4 
-0 
-1 
-1 
+25 
+25 
+2 
+5 
 
 square-of-sum tests:
 4 
